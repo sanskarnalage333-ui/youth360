@@ -1,0 +1,6 @@
+{
+  "name": "YOUTH360",
+  "description": "India's youth research, demographic analytics, threat analysis, and verified evidence platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
